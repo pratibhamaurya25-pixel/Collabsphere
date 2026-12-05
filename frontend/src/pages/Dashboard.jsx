@@ -225,11 +225,6 @@ function Dashboard() {
           </div>
 
           <div className="topbar-right">
-            <button className="notification-btn">
-              <Bell size={20} />
-              <span></span>
-            </button>
-
             <div className="topbar-profile">
               <div className="user-avatar">
                 {user?.fullName?.charAt(0).toUpperCase() || "U"}
