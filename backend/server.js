@@ -14,16 +14,20 @@ const app = express();
 
 const PORT = process.env.PORT || 5000;
 
-// Middleware
+
+const allowedOrigins = [
+  "http://localhost:5173",
+  "http://localhost:5174",
+  process.env.CLIENT_URL,
+].filter(Boolean);
+
 app.use(
   cors({
-    origin: [
-      "http://localhost:5173",
-      "http://localhost:5174",
-    ],
+    origin: allowedOrigins,
     credentials: true,
   })
 );
+
 
 app.use(express.json());
 app.use("/api/auth", authRoutes);
