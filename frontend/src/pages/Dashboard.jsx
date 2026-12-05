@@ -16,7 +16,6 @@ import {
   LogOut,
   Plus,
   Search,
-  Bell,
   FileText,
   Upload,
   ArrowUpRight,
