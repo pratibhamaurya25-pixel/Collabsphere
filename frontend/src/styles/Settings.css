@@ -1,0 +1,645 @@
+
+/* =====================================
+   SETTINGS PAGE
+===================================== */
+
+.settings-page {
+  min-height: 100vh;
+  display: flex;
+  background: #0b1120;
+  color: #f5f5f7;
+}
+
+.settings-main {
+  flex: 1;
+  min-width: 0;
+  margin-left: 270px;
+  padding: 38px 40px;
+  box-sizing: border-box;
+  background: #0b1120;
+}
+
+/* =====================================
+   SETTINGS HEADER
+===================================== */
+
+.settings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.settings-eyebrow {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.settings-header h1 {
+  color: #ffffff;
+  font-size: 28px;
+  margin-bottom: 9px;
+}
+
+.settings-header > div > p:last-child {
+  color: #929db2;
+  font-size: 13px;
+}
+
+/* =====================================
+   SETTINGS CONTAINER
+===================================== */
+
+.settings-container {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+/* =====================================
+   SETTINGS TABS
+===================================== */
+
+.settings-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  margin-bottom: 22px;
+  background: #111827;
+  border: 1px solid #29334a;
+  border-radius: 10px;
+}
+
+.settings-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  color: #9ca8bd;
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.settings-tab:hover {
+  color: #ffffff;
+  background: #202b40;
+}
+
+.settings-tab.active {
+  color: #c4b5fd;
+  background: #302354;
+  font-weight: 600;
+}
+
+/* =====================================
+   SETTINGS CONTENT
+===================================== */
+
+.settings-content {
+  padding: 28px;
+  background: #111827;
+  border: 1px solid #29334a;
+  border-radius: 12px;
+}
+
+.settings-section-heading {
+  margin-bottom: 27px;
+}
+
+.settings-section-heading h2 {
+  color: #ffffff;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.settings-section-heading p {
+  color: #929db2;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   PROFILE AVATAR
+===================================== */
+
+.settings-profile-avatar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #29334a;
+}
+
+.settings-avatar {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: linear-gradient(135deg, #a78bfa, #5744e8);
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.settings-profile-avatar strong {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.settings-profile-avatar p {
+  color: #929db2;
+  font-size: 11px;
+}
+
+/* =====================================
+   SETTINGS FORM
+===================================== */
+
+.settings-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.settings-form-group label {
+  color: #d5dbea;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.settings-form-group input,
+.settings-form-group textarea {
+  width: 100%;
+  padding: 13px 14px;
+  color: #ffffff;
+  background: #0b1120;
+  border: 1px solid #344158;
+  border-radius: 8px;
+  outline: none;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.settings-form-group input:focus,
+.settings-form-group textarea:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px #8b5cf620;
+}
+
+.settings-form-group input::placeholder,
+.settings-form-group textarea::placeholder {
+  color: #68758c;
+}
+
+.settings-form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   SAVE BUTTON
+===================================== */
+
+.settings-save-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  margin-top: 10px;
+  color: #ffffff;
+  background: linear-gradient(110deg, #7c3aed, #4f46e5);
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.settings-save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px #7c3aed35;
+}
+
+/* =====================================
+   NOTIFICATION ROWS
+===================================== */
+
+.settings-notification-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 19px 0;
+  border-bottom: 1px solid #29334a;
+}
+
+.settings-notification-row h3 {
+  color: #ffffff;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.settings-notification-row p {
+  color: #929db2;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* TOGGLE SWITCH */
+
+.settings-toggle {
+  width: 43px;
+  height: 24px;
+  min-width: 43px;
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  background: #374151;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.settings-toggle span {
+  width: 18px;
+  height: 18px;
+  background: #ffffff;
+  border-radius: 50%;
+  transition: 0.25s;
+}
+
+.settings-toggle.on {
+  background: #7c3aed;
+}
+
+.settings-toggle.on span {
+  transform: translateX(19px);
+}
+
+/* =====================================
+   APPEARANCE / THEME OPTIONS
+===================================== */
+
+.settings-theme-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.settings-theme-options button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 75px;
+  padding: 10px;
+  color: #aab5c8;
+  background: #0b1120;
+  border: 1px solid #344158;
+  border-radius: 10px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.settings-theme-options button span {
+  font-size: 20px;
+}
+
+.settings-theme-options button:hover {
+  border-color: #8b5cf6;
+}
+
+.settings-theme-options button.active {
+  color: #c4b5fd;
+  background: #302354;
+  border: 1px solid #8b5cf6;
+}
+
+/* THEME HINT */
+
+.settings-hint {
+  color: #929db2;
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 18px 0;
+}
+
+/* =====================================
+   SECURITY CARDS
+===================================== */
+
+.settings-security-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 20px;
+  margin-bottom: 15px;
+  background: #151f31;
+  border: 1px solid #29334a;
+  border-radius: 10px;
+}
+
+.settings-security-card > svg {
+  min-width: 25px;
+  color: #a78bfa;
+}
+
+.settings-security-card h3 {
+  color: #ffffff;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.settings-security-card p {
+  color: #929db2;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   SUCCESS MESSAGE
+===================================== */
+
+.settings-message {
+  padding: 13px 15px;
+  margin-top: 22px;
+  color: #6ee7b7;
+  background: #123b30;
+  border: 1px solid #226b50;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+  .settings-main {
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 700px) {
+  .settings-main {
+  width: 100%;
+  margin-left: 0;
+  padding: 25px 16px;
+  box-sizing: border-box;
+}
+  .settings-header h1 {
+    font-size: 24px;
+  }
+
+  .settings-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .settings-tab {
+    padding: 12px 8px;
+  }
+
+  .settings-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 450px) {
+  .settings-main {
+    padding: 20px 12px;
+  }
+
+  .settings-header h1 {
+    font-size: 21px;
+  }
+
+  .settings-tabs {
+    gap: 5px;
+    padding: 6px;
+  }
+
+  .settings-tab {
+    gap: 6px;
+    font-size: 11px;
+  }
+
+  .settings-content {
+    padding: 16px;
+  }
+
+  .settings-theme-options {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-notification-row {
+    gap: 10px;
+  }
+
+  .settings-notification-row p {
+    max-width: 220px;
+  }
+}
+
+/* =====================================
+   SETTINGS PAGE - LIGHT MODE
+===================================== */
+
+[data-theme="light"] .settings-page {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+[data-theme="light"] .settings-main {
+  background: #f8fafc;
+}
+
+/* Settings Header */
+
+[data-theme="light"] .settings-header h1 {
+  color: #1e293b;
+}
+
+[data-theme="light"] .settings-header > div > p:last-child {
+  color: #64748b;
+}
+
+[data-theme="light"] .settings-eyebrow {
+  color: #7041c5;
+}
+
+/* Settings Tabs */
+
+[data-theme="light"] .settings-tabs {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+[data-theme="light"] .settings-tab {
+  color: #64748b;
+}
+
+[data-theme="light"] .settings-tab:hover {
+  color: #1e293b;
+  background: #f1f5f9;
+}
+
+[data-theme="light"] .settings-tab.active {
+  color: #7041c5;
+  background: #f3eefe;
+}
+
+/* Settings Content */
+
+[data-theme="light"] .settings-content {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+[data-theme="light"] .settings-section-heading h2 {
+  color: #1e293b;
+}
+
+[data-theme="light"] .settings-section-heading p {
+  color: #64748b;
+}
+
+/* Profile Avatar */
+
+[data-theme="light"] .settings-profile-avatar {
+  border-bottom-color: #e2e8f0;
+}
+
+[data-theme="light"] .settings-profile-avatar strong {
+  color: #1e293b;
+}
+
+[data-theme="light"] .settings-profile-avatar p {
+  color: #64748b;
+}
+
+/* Settings Form */
+
+[data-theme="light"] .settings-form-group label {
+  color: #334155;
+}
+
+[data-theme="light"] .settings-form-group input,
+[data-theme="light"] .settings-form-group textarea {
+  color: #1e293b;
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .settings-form-group input:focus,
+[data-theme="light"] .settings-form-group textarea:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px #8b5cf620;
+}
+
+[data-theme="light"] .settings-form-group input::placeholder,
+[data-theme="light"] .settings-form-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* Save Button - Keep Purple */
+
+[data-theme="light"] .settings-save-btn {
+  color: #ffffff;
+}
+
+/* Notification Rows */
+
+[data-theme="light"] .settings-notification-row {
+  border-bottom-color: #e2e8f0;
+}
+
+[data-theme="light"] .settings-notification-row h3 {
+  color: #1e293b;
+}
+
+[data-theme="light"] .settings-notification-row p {
+  color: #64748b;
+}
+
+/* Toggle Switch */
+
+[data-theme="light"] .settings-toggle {
+  background: #cbd5e1;
+}
+
+[data-theme="light"] .settings-toggle.on {
+  background: #7c3aed;
+}
+
+/* Appearance / Theme Options */
+
+[data-theme="light"] .settings-theme-options button {
+  color: #64748b;
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .settings-theme-options button:hover {
+  border-color: #8b5cf6;
+}
+
+[data-theme="light"] .settings-theme-options button.active {
+  color: #7041c5;
+  background: #f3eefe;
+  border-color: #8b5cf6;
+}
+
+/* Theme Hint */
+
+[data-theme="light"] .settings-hint {
+  color: #64748b;
+}
+
+/* Security Cards */
+
+[data-theme="light"] .settings-security-card {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+[data-theme="light"] .settings-security-card h3 {
+  color: #1e293b;
+}
+
+[data-theme="light"] .settings-security-card p {
+  color: #64748b;
+}
+
+[data-theme="light"] .settings-security-card > svg {
+  color: #7041c5;
+}
+
+/* Success Message */
+
+[data-theme="light"] .settings-message {
+  color: #15803d;
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+

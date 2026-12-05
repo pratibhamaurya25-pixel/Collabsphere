@@ -1,0 +1,312 @@
+
+/* =====================================
+   MY PROJECTS PAGE
+===================================== */
+
+.my-projects-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.my-projects-header h1 {
+  font-size: 29px;
+  margin-bottom: 9px;
+}
+
+.my-projects-header p:not(.welcome-date) {
+  color: #9998a9;
+  font-size: 13px;
+}
+
+.my-projects-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.my-project-stat {
+  padding: 22px;
+  background: #141c2c;
+  border: 1px solid #283449;
+  border-radius: 12px;
+}
+
+.my-project-stat span {
+  color: #9998a9;
+  font-size: 13px;
+}
+
+.my-project-stat h2 {
+  margin-top: 12px;
+  font-size: 27px;
+}
+
+.my-projects-section {
+  padding: 24px;
+  background: #111827;
+  border: 1px solid #283449;
+  border-radius: 13px;
+}
+
+.my-projects-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.my-projects-section-heading h2 {
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+.my-projects-section-heading p {
+  color: #9998a9;
+  font-size: 12px;
+}
+
+.my-projects-section-heading > span {
+  color: #c5b3ff;
+  font-size: 12px;
+}
+
+.my-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.my-project-card {
+  padding: 21px;
+  background: #151e30;
+  border: 1px solid #2c3a50;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.my-project-card:hover {
+  border-color: #805cf0;
+  transform: translateY(-3px);
+}
+
+.my-project-card-top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.my-project-card h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.my-project-card > p {
+  color: #9998a9;
+  font-size: 12px;
+  margin-bottom: 13px;
+}
+
+.my-project-status {
+  display: inline-block;
+  margin: 14px 0;
+  padding: 6px 10px;
+  color: #c5b3ff;
+  background: #29213f;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+.my-project-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.my-project-card-footer > a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #b9a3ff;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.my-project-card-footer > a:hover {
+  color: white;
+}
+
+.my-projects-empty {
+  padding: 45px 15px;
+  text-align: center;
+  color: #9998a9;
+}
+
+.my-projects-empty h3 {
+  color: white;
+  margin: 12px 0 7px;
+}
+
+.my-projects-empty p {
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .my-projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .my-projects-stats {
+    gap: 12px;
+  }
+
+  .my-project-stat {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 600px) {
+  .my-projects-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .my-projects-header h1 {
+    font-size: 24px;
+  }
+
+  .my-projects-header .create-project-btn {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .my-projects-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .my-projects-section {
+    padding: 16px;
+  }
+
+  .my-projects-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .my-project-card {
+    padding: 16px;
+  }
+}
+
+
+/* ========================================
+   MY PROJECTS - LIGHT MODE
+======================================== */
+
+/* HEADER */
+
+[data-theme="light"] .my-projects-header {
+  color: var(--text-primary);
+}
+
+[data-theme="light"] .my-projects-header h1 {
+  color: #111827;
+}
+
+[data-theme="light"] .my-projects-header p:not(.welcome-date) {
+  color: #64748b;
+}
+
+/* STATISTICS */
+
+[data-theme="light"] .my-project-stat {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+[data-theme="light"] .my-project-stat span {
+  color: #64748b;
+}
+
+[data-theme="light"] .my-project-stat h2 {
+  color: #111827;
+}
+
+/* PROJECTS SECTION */
+
+[data-theme="light"] .my-projects-section {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+[data-theme="light"] .my-projects-section-heading h2 {
+  color: #111827;
+}
+
+[data-theme="light"] .my-projects-section-heading p {
+  color: #64748b;
+}
+
+[data-theme="light"] .my-projects-section-heading > span {
+  color: #7c3aed;
+}
+
+/* PROJECT CARDS */
+
+[data-theme="light"] .my-project-card {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+  color: #111827;
+}
+
+[data-theme="light"] .my-project-card:hover {
+  background: #f5f3ff;
+  border-color: #8b5cf6;
+  box-shadow: 0 8px 20px rgba(109, 40, 217, 0.08);
+}
+
+[data-theme="light"] .my-project-card h3 {
+  color: #111827;
+}
+
+[data-theme="light"] .my-project-card > p {
+  color: #64748b;
+}
+
+/* PROJECT STATUS */
+
+[data-theme="light"] .my-project-status {
+  color: #6d28d9;
+  background: #ede9fe;
+}
+
+/* CARD FOOTER */
+
+[data-theme="light"] .my-project-card-footer > a {
+  color: #7c3aed;
+}
+
+[data-theme="light"] .my-project-card-footer > a:hover {
+  color: #5b21b6;
+}
+
+/* EMPTY STATE */
+
+[data-theme="light"] .my-projects-empty {
+  color: #64748b;
+}
+
+[data-theme="light"] .my-projects-empty h3 {
+  color: #111827;
+}

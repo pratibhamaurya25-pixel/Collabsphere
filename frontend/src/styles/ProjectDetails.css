@@ -1,0 +1,1422 @@
+
+/* =====================================
+   PROJECT DETAILS - MAIN PAGE
+===================================== */
+
+.project-details-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 15% 0%,
+      rgba(118, 83, 232, 0.08),
+      transparent 35%
+    ),
+    #0b0b12;
+  color: #f1f1f7;
+  font-family: "Inter", sans-serif;
+}
+
+.project-details-container {
+  width: 100%;
+  max-width: 1450px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 35px 40px;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.project-details-header {
+  height: 72px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #101019;
+  border-bottom: 1px solid #252536;
+}
+
+.project-details-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #7653e8;
+  border-radius: 10px;
+  color: white;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.back-dashboard-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #aaaabb;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.back-dashboard-link:hover {
+  color: #a78bfa;
+}
+
+.project-settings-btn {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #191925;
+  border: 1px solid #303044;
+  border-radius: 8px;
+  color: #aaaabb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.project-settings-btn:hover {
+  color: #ffffff;
+  background: #29243d;
+  border-color: #7653e8;
+}
+
+/* =====================================
+   PROJECT OVERVIEW CARD
+===================================== */
+
+.project-overview-card {
+  padding: 32px;
+  background: #12121d;
+  border: 1px solid #29293b;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.project-title-row {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.project-title-left {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 19px;
+}
+
+.project-large-icon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #251d40;
+  border: 1px solid #49377b;
+  border-radius: 13px;
+  color: #a78bfa;
+}
+
+.project-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.project-status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #2b2419;
+  color: #f0bd6b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.project-visibility {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #202033;
+  color: #aaaabb;
+  font-size: 11px;
+}
+
+.project-title-left h1 {
+  font-size: 30px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 9px;
+  overflow-wrap: anywhere;
+}
+
+.project-created-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #85859a;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* =====================================
+   PROJECT ACTION BUTTONS
+===================================== */
+
+.project-title-actions {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  column-gap: 20px;
+  row-gap: 20px;
+}
+
+.project-primary-btn {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  background: #1b1b29;
+  border: 1px solid #343448;
+  border-radius: 8px;
+  color: #d6d6e5;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.project-primary-btn:hover {
+  background: #29243d;
+  border-color: #7653e8;
+  color: #c4b5fd;
+  transform: translateY(-2px);
+}
+
+.project-primary-btn:first-child {
+  background: #7653e8;
+  border-color: #7653e8;
+  color: white;
+}
+
+.project-primary-btn:first-child:hover {
+  background: #896cf3;
+}
+
+.project-primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.project-more-btn {
+  min-width: 42px;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1b1b29;
+  border: 1px solid #343448;
+  border-radius: 8px;
+  color: #aaaabb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.project-more-btn:hover {
+  background: #29243d;
+  color: white;
+  border-color: #7653e8;
+}
+
+.project-main-description {
+  margin: 22px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid #29293b;
+  color: #aaaabb;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   DELETE PROJECT BUTTON
+===================================== */
+
+.project-delete-btn {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: rgba(239, 68, 68, 0.10);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: 8px;
+  color: #f87171;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.project-delete-btn:hover {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.25);
+  transform: translateY(-2px);
+}
+
+.project-delete-btn:active {
+  transform: scale(0.96);
+}
+
+.project-delete-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* =====================================
+   PROJECT TABS
+===================================== */
+
+.project-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 5px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #29293b;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #49377b transparent;
+}
+
+.project-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 18px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #85859a;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.project-tab:hover {
+  color: #d5c8ff;
+}
+
+.project-tab.active {
+  color: #a78bfa;
+  border-bottom-color: #896cf3;
+}
+
+/* =====================================
+   MAIN CONTENT GRID
+===================================== */
+
+.project-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.project-main-column,
+.project-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* =====================================
+   SECTION CARDS
+===================================== */
+
+.project-section-card {
+  padding: 24px;
+  background: #12121d;
+  border: 1px solid #29293b;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-section-card:hover {
+  border-color: #39334f;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.project-section-heading h2,
+.project-info-card h2 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 7px;
+}
+
+.project-section-heading p {
+  color: #85859a;
+  font-size: 12px;
+  margin: 0;
+}
+
+.project-section-heading > svg {
+  color: #a78bfa;
+}
+
+/* =====================================
+   TECHNOLOGY STACK
+===================================== */
+
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+
+.project-tech-tag {
+  padding: 9px 14px;
+  background: #211b38;
+  border: 1px solid #413366;
+  border-radius: 7px;
+  color: #c4b5fd;
+  font-size: 12px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.project-tech-tag:hover {
+  background: #30244f;
+  border-color: #7653e8;
+}
+
+/* =====================================
+   RECENT ACTIVITY
+===================================== */
+
+.project-activity-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #29293b;
+}
+
+.project-activity-item:first-child {
+  padding-top: 0;
+}
+
+.project-activity-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.activity-icon {
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #251d40;
+  border-radius: 9px;
+  color: #a78bfa;
+}
+
+.activity-info h3 {
+  font-size: 13px;
+  color: #eeeeF5;
+  margin: 0 0 6px;
+}
+
+.activity-info p {
+  font-size: 12px;
+  color: #9999ad;
+  margin: 0 0 7px;
+  line-height: 1.6;
+}
+
+.activity-info span {
+  color: #74748a;
+  font-size: 11px;
+}
+
+/* =====================================
+   TEAM MEMBERS
+===================================== */
+
+.project-member-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.project-member-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.member-avatar {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #7653e8, #47328e);
+  border-radius: 50%;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.member-info h3 {
+  color: #eeeeF5;
+  font-size: 13px;
+  margin: 0 0 5px;
+  font-weight: 600;
+}
+
+.member-info p {
+  color: #85859a;
+  font-size: 11px;
+  margin: 0;
+}
+
+.invite-member-link {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px;
+  margin-top: 22px;
+  background: #211b38;
+  border: 1px solid #49377b;
+  border-radius: 8px;
+  color: #b49aff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.invite-member-link:hover {
+  background: #30244f;
+  border-color: #896cf3;
+}
+
+.invite-member-link:active {
+  transform: scale(0.97);
+}
+
+.remove-member-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 13px;
+  margin-left: auto;
+  background: rgba(239, 68, 68, 0.10);
+  border: 1px solid rgba(239, 68, 68, 0.30);
+  border-radius: 7px;
+  color: #f87171;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.remove-member-btn:hover {
+  background: rgba(239, 68, 68, 0.18);
+  border-color: #ef4444;
+  color: #fca5a5;
+  transform: translateY(-1px);
+}
+
+.remove-member-btn:active {
+  transform: scale(0.96);
+}
+
+.remove-member-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   PROJECT INFORMATION
+===================================== */
+
+.project-info-card h2 {
+  margin-bottom: 20px;
+}
+
+.project-info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #29293b;
+}
+
+.project-info-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.project-info-row span {
+  color: #85859a;
+  font-size: 12px;
+}
+
+.project-info-row strong {
+  color: #dedee9;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* =====================================
+   TAB PLACEHOLDER
+===================================== */
+
+.project-tab-placeholder {
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.project-tab-placeholder > svg {
+  color: #a78bfa;
+  margin-bottom: 15px;
+}
+
+.project-tab-placeholder h2 {
+  color: #ffffff;
+  font-size: 21px;
+  margin: 0 0 10px;
+}
+
+.project-tab-placeholder p {
+  color: #85859a;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =====================================
+   INVITE MEMBER FORM
+===================================== */
+
+.project-invite-form {
+  margin-bottom: 25px;
+  padding: 28px;
+  background: linear-gradient(145deg, #171525, #12121d);
+  border: 1px solid #39304f;
+  border-radius: 14px;
+  animation: inviteSlide 0.3s ease;
+}
+
+@keyframes inviteSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.invite-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.invite-form-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #251d40;
+  border: 1px solid #49377b;
+  border-radius: 12px;
+  color: #a78bfa;
+  flex-shrink: 0;
+}
+
+.invite-form-heading h2 {
+  color: #ffffff;
+  font-size: 19px;
+  margin: 0 0 6px;
+  font-weight: 650;
+}
+
+.invite-form-heading p {
+  color: #9292a8;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.invite-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: 100%;
+  max-width: 550px;
+  margin-bottom: 22px;
+}
+
+.invite-input-group label {
+  color: #c7c7d6;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.invite-input-group input {
+  width: 100%;
+  height: 46px;
+  padding: 0 15px;
+  background: #0e0e18;
+  border: 1px solid #343448;
+  border-radius: 9px;
+  outline: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.25s ease;
+  box-sizing: border-box;
+}
+
+.invite-input-group input::placeholder {
+  color: #77778d;
+}
+
+.invite-input-group input:focus {
+  border-color: #896cf3;
+  box-shadow: 0 0 0 3px rgba(137, 108, 243, 0.13);
+}
+
+/* =====================================
+   FORM BUTTONS
+===================================== */
+
+.invite-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.invite-form-actions .project-primary-btn {
+  background: #7653e8;
+  border-color: #7653e8;
+  color: #ffffff;
+  padding: 12px 19px;
+  font-size: 13px;
+}
+
+.invite-form-actions .project-primary-btn:hover {
+  background: #896cf3;
+  border-color: #896cf3;
+}
+
+.invite-form-actions .project-primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.invite-cancel-btn {
+  padding: 12px 20px;
+  background: #20202d;
+  border: 1px solid #39394b;
+  border-radius: 8px;
+  color: #c2c2d2;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.invite-cancel-btn:hover {
+  background: #30303e;
+  border-color: #62627b;
+  color: #ffffff;
+}
+
+/* =====================================
+   SUCCESS AND ERROR MESSAGES
+===================================== */
+
+.invite-success-message {
+  margin-top: 16px;
+  padding: 14px 17px;
+  margin-bottom: 20px;
+  background: rgba(34, 197, 94, 0.09);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: 9px;
+  color: #86efac;
+  font-size: 13px;
+}
+
+.invite-error-message {
+  padding: 14px 17px;
+  margin-bottom: 20px;
+  background: rgba(239, 68, 68, 0.09);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 9px;
+  color: #fca5a5;
+  font-size: 13px;
+}
+
+/* =====================================
+   EDIT PROJECT FORM
+===================================== */
+
+.project-edit-form {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(145deg, #171525, #12121d);
+  border: 1px solid #39304f;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  animation: inviteSlide 0.3s ease;
+}
+
+.project-edit-form .invite-form-heading {
+  padding-bottom: 22px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #302b40;
+}
+
+.project-edit-form .invite-form-icon {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #30224f, #211b38);
+  border: 1px solid #554080;
+  border-radius: 12px;
+  color: #b49aff;
+}
+
+.project-edit-form .invite-form-heading h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.project-edit-form .invite-form-heading p {
+  color: #9292a8;
+  font-size: 13px;
+}
+
+.project-edit-form .invite-input-group {
+  max-width: 650px;
+  margin-bottom: 22px;
+  gap: 10px;
+}
+
+.project-edit-form .invite-input-group label {
+  color: #c7c7d6;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.project-edit-form .invite-input-group input,
+.project-edit-form .invite-input-group textarea,
+.project-edit-form .invite-input-group select {
+  width: 100%;
+  min-height: 45px;
+  padding: 12px 15px;
+  background: #0e0e18;
+  border: 1px solid #343448;
+  border-radius: 9px;
+  color: #eeeeF5;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+.project-edit-form .invite-input-group input::placeholder,
+.project-edit-form .invite-input-group textarea::placeholder {
+  color: #77778d;
+}
+
+.project-edit-form .invite-input-group textarea {
+  min-height: 115px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.project-edit-form .invite-input-group select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23a78bfa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  padding-right: 40px;
+}
+
+.project-edit-form .invite-input-group select option {
+  background: #171525;
+  color: #ffffff;
+}
+
+.project-edit-form .invite-input-group input:focus,
+.project-edit-form .invite-input-group textarea:focus,
+.project-edit-form .invite-input-group select:focus {
+  border-color: #896cf3;
+  box-shadow: 0 0 0 3px rgba(137, 108, 243, 0.15);
+  background-color: #12111e;
+}
+
+.project-edit-form .invite-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #302b40;
+}
+
+.project-edit-form .invite-form-actions .project-primary-btn {
+  min-width: 130px;
+  min-height: 43px;
+  padding: 11px 20px;
+  background: linear-gradient(135deg, #7653e8, #6542d5);
+  border: 1px solid #896cf3;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(118, 83, 232, 0.18);
+}
+
+.project-edit-form .invite-form-actions .project-primary-btn:hover {
+  background: linear-gradient(135deg, #896cf3, #7653e8);
+  box-shadow: 0 5px 18px rgba(118, 83, 232, 0.3);
+  transform: translateY(-2px);
+}
+
+.project-edit-form .invite-form-actions .project-primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.project-edit-form .invite-form-actions .invite-cancel-btn {
+  min-width: 80px;
+  min-height: 43px;
+  padding: 11px 20px;
+  background: #20202d;
+  border: 1px solid #39394b;
+  border-radius: 9px;
+  color: #c2c2d2;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.project-edit-form .invite-form-actions .invite-cancel-btn:hover {
+  background: #30243e;
+  border-color: #7653e8;
+  color: #ffffff;
+}
+
+/* =====================================
+   FOCUS ACCESSIBILITY
+===================================== */
+
+.project-tab:focus-visible,
+.project-primary-btn:focus-visible,
+.invite-member-link:focus-visible,
+.invite-cancel-btn:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 3px;
+}
+
+.remove-member-btn:focus-visible,
+.project-delete-btn:focus-visible {
+  outline: 2px solid #f87171;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLET
+===================================== */
+
+@media (max-width: 1100px) {
+  .project-content-grid {
+    grid-template-columns: minmax(0, 1fr) 300px;
+  }
+}
+
+@media (max-width: 850px) {
+  .project-details-header {
+    padding: 0 22px;
+  }
+
+  .project-details-container {
+    padding: 25px 22px;
+  }
+
+  .project-content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+  .project-details-header {
+    height: 65px;
+    padding: 0 15px;
+  }
+
+  .project-details-logo {
+    font-size: 17px;
+    gap: 8px;
+  }
+
+  .brand-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .header-right {
+    gap: 10px;
+  }
+
+  .back-dashboard-link {
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .back-dashboard-link svg {
+    width: 15px;
+  }
+
+  .project-settings-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .project-details-container {
+    padding: 20px 14px;
+  }
+
+  .project-overview-card {
+    padding: 20px;
+  }
+
+  .project-title-left {
+    gap: 12px;
+  }
+
+  .project-large-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .project-large-icon svg {
+    width: 23px;
+  }
+
+  .project-title-left h1 {
+    font-size: 23px;
+  }
+
+  .project-title-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .project-primary-btn,
+  .project-delete-btn {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 7px;
+    font-size: 11px;
+    white-space: normal;
+  }
+
+  .project-more-btn {
+    width: 100%;
+  }
+
+  .project-main-description {
+    font-size: 12px;
+  }
+
+  .project-tabs {
+    gap: 0;
+  }
+
+  .project-tab {
+    padding: 13px 12px;
+    font-size: 12px;
+  }
+
+  .project-section-card {
+    padding: 19px;
+  }
+
+  .project-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .project-invite-form,
+  .project-edit-form {
+    padding: 19px;
+  }
+
+  .invite-form-heading h2 {
+    font-size: 16px;
+  }
+
+  .invite-form-heading p {
+    font-size: 12px;
+  }
+
+  .invite-input-group,
+  .project-edit-form .invite-input-group {
+    max-width: 100%;
+  }
+
+  .invite-form-actions,
+  .project-edit-form .invite-form-actions {
+    flex-wrap: wrap;
+  }
+
+  .invite-form-actions button,
+  .project-edit-form .invite-form-actions button {
+    flex: 1;
+  }
+
+  .project-edit-form .invite-form-heading h2 {
+    font-size: 17px;
+  }
+}
+
+/* =====================================
+   VERY SMALL SCREENS
+===================================== */
+
+@media (max-width: 380px) {
+  .back-dashboard-link {
+    font-size: 0;
+  }
+
+  .back-dashboard-link svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .project-title-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* =====================================
+   PROJECT DETAILS - LIGHT MODE
+===================================== */
+
+[data-theme="light"] .project-details-page {
+  background: #f8fafc;
+  color: #111827;
+}
+
+[data-theme="light"] .project-details-header {
+  background: #ffffff;
+  border-bottom-color: #e2e8f0;
+}
+
+[data-theme="light"] .project-details-logo {
+  color: #111827;
+}
+
+[data-theme="light"] .back-dashboard-link {
+  color: #64748b;
+}
+
+[data-theme="light"] .back-dashboard-link:hover {
+  color: #7653e8;
+}
+
+[data-theme="light"] .project-settings-btn,
+[data-theme="light"] .project-primary-btn,
+[data-theme="light"] .project-more-btn {
+  background: #f1f5f9;
+  border-color: #e2e8f0;
+  color: #475569;
+}
+
+[data-theme="light"] .project-settings-btn:hover,
+[data-theme="light"] .project-primary-btn:hover,
+[data-theme="light"] .project-more-btn:hover {
+  background: #ede9fe;
+  border-color: #7653e8;
+  color: #6d28d9;
+}
+
+[data-theme="light"] .project-overview-card,
+[data-theme="light"] .project-section-card {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+[data-theme="light"] .project-section-card:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+[data-theme="light"] .project-large-icon,
+[data-theme="light"] .activity-icon,
+[data-theme="light"] .invite-form-icon {
+  background: #ede9fe;
+  border-color: #ddd6fe;
+  color: #7653e8;
+}
+
+[data-theme="light"] .project-title-left h1,
+[data-theme="light"] .project-section-heading h2,
+[data-theme="light"] .project-info-card h2,
+[data-theme="light"] .project-tab-placeholder h2,
+[data-theme="light"] .invite-form-heading h2 {
+  color: #111827;
+}
+
+[data-theme="light"] .project-created-date,
+[data-theme="light"] .project-section-heading p,
+[data-theme="light"] .activity-info span,
+[data-theme="light"] .member-info p,
+[data-theme="light"] .project-info-row span,
+[data-theme="light"] .project-tab-placeholder p,
+[data-theme="light"] .invite-form-heading p {
+  color: #64748b;
+}
+
+[data-theme="light"] .project-visibility {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+[data-theme="light"] .project-main-description {
+  border-top-color: #e2e8f0;
+  color: #475569;
+}
+
+[data-theme="light"] .project-tabs {
+  border-bottom-color: #e2e8f0;
+}
+
+[data-theme="light"] .project-tab {
+  color: #64748b;
+}
+
+[data-theme="light"] .project-tab:hover {
+  color: #6d28d9;
+}
+
+[data-theme="light"] .project-tab.active {
+  color: #7653e8;
+  border-bottom-color: #7653e8;
+}
+
+[data-theme="light"] .project-tech-tag {
+  background: #f5f3ff;
+  border-color: #ddd6fe;
+  color: #6d28d9;
+}
+
+[data-theme="light"] .project-tech-tag:hover {
+  background: #ede9fe;
+  border-color: #7653e8;
+}
+
+[data-theme="light"] .project-activity-item,
+[data-theme="light"] .project-info-row {
+  border-bottom-color: #e2e8f0;
+}
+
+[data-theme="light"] .activity-info h3,
+[data-theme="light"] .member-info h3 {
+  color: #1e293b;
+}
+
+[data-theme="light"] .activity-info p {
+  color: #64748b;
+}
+
+[data-theme="light"] .invite-member-link {
+  background: #f5f3ff;
+  border-color: #ddd6fe;
+  color: #6d28d9;
+}
+
+[data-theme="light"] .invite-member-link:hover {
+  background: #ede9fe;
+  border-color: #7653e8;
+}
+
+[data-theme="light"] .project-info-row strong {
+  color: #1e293b;
+}
+
+/* Invite and Edit Forms */
+
+[data-theme="light"] .project-invite-form,
+[data-theme="light"] .project-edit-form {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+}
+
+[data-theme="light"] .project-edit-form .invite-form-heading {
+  border-bottom-color: #e2e8f0;
+}
+
+[data-theme="light"] .invite-input-group label {
+  color: #334155;
+}
+
+[data-theme="light"] .invite-input-group input,
+[data-theme="light"] .project-edit-form .invite-input-group input,
+[data-theme="light"] .project-edit-form .invite-input-group textarea,
+[data-theme="light"] .project-edit-form .invite-input-group select {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+  color: #111827;
+}
+
+[data-theme="light"] .invite-input-group input::placeholder,
+[data-theme="light"] .project-edit-form .invite-input-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+[data-theme="light"] .project-edit-form .invite-input-group select option {
+  background: #ffffff;
+  color: #111827;
+}
+
+[data-theme="light"] .project-edit-form .invite-input-group input:focus,
+[data-theme="light"] .project-edit-form .invite-input-group textarea:focus,
+[data-theme="light"] .project-edit-form .invite-input-group select:focus {
+  background-color: #ffffff;
+}
+
+[data-theme="light"] .invite-cancel-btn,
+[data-theme="light"] .project-edit-form .invite-form-actions .invite-cancel-btn {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+[data-theme="light"] .invite-cancel-btn:hover,
+[data-theme="light"] .project-edit-form .invite-form-actions .invite-cancel-btn:hover {
+  background: #e2e8f0;
+  border-color: #7653e8;
+  color: #6d28d9;
+}
+
+/* Keep primary and destructive buttons distinct */
+
+[data-theme="light"] .project-primary-btn:first-child,
+[data-theme="light"] .invite-form-actions .project-primary-btn {
+  background: #7653e8;
+  border-color: #7653e8;
+  color: #ffffff;
+}
+
+[data-theme="light"] .project-primary-btn:first-child:hover,
+[data-theme="light"] .invite-form-actions .project-primary-btn:hover {
+  background: #6240d5;
+  color: #ffffff;
+}
+
+[data-theme="light"] .project-delete-btn,
+[data-theme="light"] .remove-member-btn {
+  background: rgba(239, 68, 68, 0.08);
+  color: #dc2626;
+}
+

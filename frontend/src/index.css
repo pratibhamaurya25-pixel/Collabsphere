@@ -1,0 +1,90 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* =========================
+   DARK THEME
+========================= */
+
+:root {
+  color-scheme: dark;
+
+  --bg-primary: #080b16;
+  --bg-secondary: #111827;
+  --bg-card: #1a2335;
+  --bg-sidebar: #111827;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+
+  --border-color: #293449;
+
+  --primary-color: #7653e8;
+  --primary-hover: #6240d5;
+
+  --input-bg: #111827;
+}
+
+/* =========================
+   LIGHT THEME
+========================= */
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-sidebar: #f1f5f9;
+
+  --text-primary: #111827;
+  --text-secondary: #64748b;
+
+  --border-color: #e2e8f0;
+
+  --primary-color: #7653e8;
+  --primary-hover: #6240d5;
+
+  --input-bg: #ffffff;
+}
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #7c3aed;
+  color: white;
+}
